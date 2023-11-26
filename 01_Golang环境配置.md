@@ -24,7 +24,7 @@
 
 * 在hello.go文件中输入以下代码：
 
-```
+```go
 package main
 
 import "fmt"
