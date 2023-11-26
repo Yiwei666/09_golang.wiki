@@ -35,7 +35,7 @@ func main() {
 
 ```
 
-* 保存文件。
+* 保存文件为hello.go。
 
 * 打开命令提示符或PowerShell窗口，并导航到保存了hello.go文件的目录。
 
